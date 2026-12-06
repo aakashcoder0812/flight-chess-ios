@@ -1,0 +1,27 @@
+name: FlightChat
+options:
+  bundleIdPrefix: io.amsolve
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  FlightChat:
+    type: application
+    platform: iOS
+    sources: [App]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.amsolve.flightchat
+        MARKETING_VERSION: "0.1"
+        CURRENT_PROJECT_VERSION: "1"
+        TARGETED_DEVICE_FAMILY: "1"
+        GENERATE_INFOPLIST_FILE: YES
+        SWIFT_VERSION: "5.0"
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: Flight Chat
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        NSLocalNetworkUsageDescription: Finds the other phone nearby to chat and play, without internet.
+        NSBluetoothAlwaysUsageDescription: Uses Bluetooth to connect to the other phone nearby.
+        NSBonjourServices: [_fltchat._tcp, _fltchat._udp]
